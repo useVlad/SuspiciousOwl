@@ -719,7 +719,7 @@ ANIMATION
   height: 16px;
   border-radius: 50%;
   margin-inline: 8px;
-  background-color: #ffffff;
+  background-color: #fff;
 }
 @keyframes dot {
   0% {
